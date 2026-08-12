@@ -1,0 +1,15 @@
+yt-dlp>=2024.0.0
+openai-whisper
+faster-whisper
+edge-tts>=6.1.0
+imageio-ffmpeg
+pydub
+numpy
+scipy
+soundfile
+rich
+gradio
+torch
+torchaudio
+deep-translator
+SpeechRecognition
